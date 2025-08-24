@@ -10,10 +10,10 @@
             max-width: 500px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #f8f9fa;
+            background-color: yellow;
         }
         .container {
-            background-color: white;
+            background-color: cyan;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
@@ -130,6 +130,54 @@
         .instructions li {
             margin-bottom: 5px;
         }
+        
+        /* Tombol baru yang ditambahkan */
+        .contact-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .contact-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+        .register-btn {
+            background-color: #4CAF50;
+        }
+        .telegram-btn {
+            background-color: #0088cc;
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+        }
+        .note-section {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #fff3cd;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            text-align: center;
+        }
+        .note-section p {
+            margin: 0;
+            font-weight: bold;
+            color: #856404;
+        }
     </style>
 </head>
 <body>
@@ -159,6 +207,22 @@
         
         <div class="result" id="result">
             Hasil Prediksi: -
+        </div>
+        
+        <div class="note-section">
+            <p>Untuk Prediksi B/K Dan Warna+Angka, Bisa hubungi Admin</p>
+        </div>
+        
+        <div class="contact-buttons">
+            <a href="https://55d8krb.com/#/register?invitationCode=618741674553" class="contact-btn register-btn" target="_blank">
+                Daftar Sekarang
+            </a>
+            <a href="https://t.me/ichal025" class="contact-btn telegram-btn" target="_blank">
+                Telegram
+            </a>
+            <a href="https://wa.me/6282267722152" class="contact-btn whatsapp-btn" target="_blank">
+                WhatsApp
+            </a>
         </div>
         
         <div class="instructions">
